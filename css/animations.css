@@ -1,0 +1,407 @@
+
+/* ===========================
+   1. HEADER & NAVIGATION ANIMATIONS
+   =========================== */
+
+.logo {
+    animation: fadeInDown 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.logo:hover {
+    transform: scale(1.03) !important;
+    filter: brightness(1.1);
+    letter-spacing: 1px !important;
+}
+
+.nav-link {
+    position: relative;
+    padding-bottom: 4px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #2d4a2d;
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    letter-spacing: 0.5px;
+}
+
+/* Hamburger Menu Animation */
+.nav.active {
+    animation: slideInRight 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    backdrop-filter: blur(10px);
+}
+
+/* ===========================
+   2. BUTTON ANIMATIONS
+   =========================== */
+
+.btn {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s;
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+.btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.btn:active {
+    transform: translateY(0) !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #2d4a2d 0%, #1f3a1f 100%) !important;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #1f3a1f 0%, #152a15 100%) !important;
+}
+
+/* ===========================
+   3. HERO SECTION ANIMATIONS
+   =========================== */
+
+.award-badge {
+    animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.2s both;
+    backdrop-filter: blur(10px);
+}
+
+.hero-heading {
+    animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.4s both;
+}
+
+.stats-row {
+    animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.6s both;
+}
+
+.btn-hero {
+    animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.8s both;
+}
+
+/* ===========================
+   4. IMAGE GALLERY ANIMATIONS
+   =========================== */
+
+.main-product-image {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.main-product-image.changing {
+    animation: scaleIn 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.thumbnail {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.thumbnail:hover {
+    transform: scale(1.05) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.thumbnail.active {
+    box-shadow: 0 2px 8px rgba(45, 74, 45, 0.3) !important;
+}
+
+.gallery-arrow {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.gallery-arrow:hover {
+    transform: scale(1.1) !important;
+}
+
+.gallery-arrow:active {
+    transform: scale(0.95) !important;
+}
+
+.dot {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.dot:hover {
+    transform: scale(1.2);
+}
+
+/* ===========================
+   5. RADIO BUTTONS & CARDS
+   =========================== */
+
+.subscription-option {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.subscription-option:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1) !important;
+    transform: translateY(-2px);
+}
+
+.subscription-content {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.subscription-content.active {
+    animation: fadeInUp 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fragrance-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.fragrance-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1) !important;
+}
+
+.radio-dot {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+input:checked ~ .fragrance-image .radio-dot {
+    animation: scaleIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ===========================
+   6. ACCORDION ANIMATIONS
+   =========================== */
+
+.accordion-item {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.accordion-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.accordion-body {
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
+                padding 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+                opacity 0.3s ease !important;
+    opacity: 0;
+}
+
+.accordion-item.active .accordion-body {
+    opacity: 1;
+}
+
+.accordion-icon {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.accordion-item.active .accordion-icon {
+    transform: rotate(180deg);
+}
+
+/* ===========================
+   7. STATS SECTION ANIMATIONS
+   =========================== */
+
+.stats-section {
+    background: linear-gradient(135deg, #2d4a2d 0%, #5a7a5a 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.stats-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 200%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+    animation: shimmer 8s infinite;
+}
+
+.stat-block {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stat-block.animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===========================
+   8. COMPARISON TABLE ANIMATIONS
+   =========================== */
+
+.comparison-table tbody tr {
+    transition: background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.comparison-table tbody tr:hover {
+    background-color: rgba(45, 74, 45, 0.03);
+}
+
+.comparison-table td.highlight {
+    position: relative;
+}
+
+.comparison-table td.highlight::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(45, 74, 45, 0.08) 0%, transparent 70%);
+    animation: glow 3s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.icon-check,
+.icon-cross {
+    animation: scaleIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.icon-check:hover,
+.icon-cross:hover {
+    transform: scale(1.1);
+}
+
+.product-thumb {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.product-header:hover .product-thumb {
+    transform: scale(1.05);
+}
+
+/* ===========================
+   9. FOOTER ANIMATIONS
+   =========================== */
+
+.footer {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.footer-link {
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.footer-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: #ffffff;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-link:hover::after {
+    width: 100%;
+}
+
+.social-link {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.social-link:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+.newsletter-input {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.newsletter-input:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2) !important;
+    transform: scale(1.01);
+}
+
+/* ===========================
+   10. COLLECTION SECTION
+   =========================== */
+
+.collection-title {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.collection-title.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.collection-image img {
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.collection-image:hover img {
+    transform: scale(1.02);
+}
+
+/* ===========================
+   11. SCROLL ANIMATIONS
+   =========================== */
+
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fade-in-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===========================
+   12. LOADING STATES
+   =========================== */
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+.btn:disabled:hover {
+    transform: none !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
